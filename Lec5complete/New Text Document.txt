@@ -1,0 +1,472 @@
+PS D:\DevOps\13nov25> ssh root@185.217.126.127
+ssh: connect to host 185.217.126.127 port 22: No route to host
+PS D:\DevOps\13nov25> ssh root@185.217.126.127
+root@185.217.126.127's password: 
+Welcome to Ubuntu 22.04.5 LTS (GNU/Linux 5.15.0-160-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Thu Nov 13 04:33:07 CET 2025
+
+  System load:           1.19
+  Usage of /:            1.5% of 145.19GB
+  Memory usage:          4%
+  Swap usage:            0%
+  Processes:             143
+  Users logged in:       1
+  IPv4 address for eth0: 185.217.126.127
+  IPv6 address for eth0: 2a02:c207:2270:9525::1
+
+
+Expanded Security Maintenance for Applications is not enabled.     
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+New release '24.04.3 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+
+*** System restart required ***
+  _____
+ / ___/___  _  _ _____ _   ___  ___
+| |   / _ \| \| |_   _/ \ | _ )/ _ \
+| |__| (_) | .` | | |/ _ \| _ \ (_) |
+ \____\___/|_|\_| |_/_/ \_|___/\___/
+
+Welcome!
+
+This server is hosted by Contabo. If you have any questions or need help,
+please don't hesitate to contact us at support@contabo.com.
+
+Last login: Thu Nov 13 04:31:54 2025 from 49.35.195.186
+root@vmi2709525:~# pwd
+/root
+root@vmi2709525:~# cd /etc/
+root@vmi2709525:/etc# ls -al
+total 840
+drwxr-xr-x 92 root root       4096 Nov 13 04:33 .
+drwxr-xr-x 19 root root       4096 Nov 13 04:31 ..
+-rw-------  1 root root          0 Oct 21 12:48 .pwd.lock
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 PackageKit
+drwxr-xr-x  4 root root       4096 Oct 21 12:49 X11
+-rw-r--r--  1 root root       3028 Oct 21 12:48 adduser.conf
+drwxr-xr-x  2 root root       4096 Oct 21 12:52 alternatives
+drwxr-xr-x  3 root root       4096 Oct 21 12:49 apparmor
+drwxr-xr-x  8 root root       4096 Oct 21 12:50 apparmor.d
+drwxr-xr-x  3 root root       4096 Oct 21 12:50 apport
+drwxr-xr-x  8 root root       4096 Oct 21 13:01 apt
+-rw-r--r--  1 root root       2319 Jan  6  2022 bash.bashrc
+-rw-r--r--  1 root root         45 Nov 11  2021 bash_completion
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 bash_completion.d
+-rw-r--r--  1 root root        367 Dec 16  2020 bindresvport.blacklist
+drwxr-xr-x  2 root root       4096 Apr  7  2022 binfmt.d
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 byobu
+drwxr-xr-x  3 root root       4096 Oct 21 12:48 ca-certificates
+-rw-r--r--  1 root root       6731 Oct 21 12:49 ca-certificates.conf
+-rw-r--r--  1 root root       5529 Oct 21 12:48 ca-certificates.conf.dpkg-old
+drwxr-xr-x  5 root root       4096 Oct 21 12:51 cloud
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 console-setup
+drwxr-xr-x  2 root root       4096 Nov 13 04:33 containerd
+drwxr-xr-x  2 root root       4096 Nov 13 04:31 cron.d
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 cron.daily
+drwxr-xr-x  2 root root       4096 Nov 13 04:31 cron.hourly
+drwxr-xr-x  2 root root       4096 Oct 21 12:48 cron.monthly
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 cron.weekly
+-rw-r--r--  1 root root       1136 Mar 23  2022 crontab
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 cryptsetup-initramfs
+-rw-r--r--  1 root root         54 Oct 21 12:49 crypttab
+drwxr-xr-x  4 root root       4096 Oct 21 12:48 dbus-1
+-rw-r--r--  1 root root       2969 Feb 20  2022 debconf.conf
+-rw-r--r--  1 root root         13 Aug 22  2021 debian_version
+drwxr-xr-x  3 root root       4096 Nov 13 04:33 default
+-rw-r--r--  1 root root        604 Sep 16  2018 deluser.conf
+drwxr-xr-x  2 root root       4096 Oct 21 12:48 depmod.d
+drwxr-xr-x  4 root root       4096 Oct 21 12:49 dhcp
+drwxr-xr-x  2 root root       4096 Nov 10 22:46 docker
+drwxr-xr-x  4 root root       4096 Oct 21 12:49 dpkg
+-rw-r--r--  1 root root        685 Jan  8  2022 e2scrub.conf
+-rw-r--r--  1 root root         37 Oct 21 12:50 ec2_version
+-rw-r--r--  1 root root        106 Oct 21 12:48 environment
+-rw-r--r--  1 root root       1816 Dec 27  2019 ethertypes
+-rw-r--r--  1 root root        101 Oct 21 12:51 fstab
+-rw-r--r--  1 root root        694 Mar 23  2022 fuse.conf
+-rw-r--r--  1 root root       2584 Feb  3  2022 gai.conf
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 groff
+-rw-r--r--  1 root root        782 Nov 13 04:33 group
+-rw-r--r--  1 root root        768 Oct 21 12:50 group-
+drwxr-xr-x  2 root root       4096 Oct 21 12:52 grub.d
+-rw-r-----  1 root shadow      647 Nov 13 04:33 gshadow
+-rw-r-----  1 root shadow      636 Oct 21 12:50 gshadow-
+drwxr-xr-x  3 root root       4096 Feb 21  2022 gss
+-rw-r--r--  1 root root       4436 Dec 15  2020 hdparm.conf
+-rw-r--r--  1 root root         92 Oct 15  2021 host.conf
+-rw-r--r--  1 root root         11 Nov 13 04:31 hostname
+-rw-r--r--  1 root root        565 Nov 13 04:31 hosts
+-rw-r--r--  1 root root        411 Oct 21 12:50 hosts.allow
+-rw-r--r--  1 root root        711 Oct 21 12:50 hosts.deny
+drwxr-xr-x  2 root root       4096 Nov 13 04:33 init.d
+drwxr-xr-x  5 root root       4096 Oct 21 12:50 initramfs-tools
+-rw-r--r--  1 root root       1748 Jan  6  2022 inputrc
+drwxr-xr-x  4 root root       4096 Oct 21 12:48 iproute2
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 iscsi
+-rw-r--r--  1 root root         26 Sep 10  2024 issue
+-rw-r--r--  1 root root         19 Sep 10  2024 issue.net
+drwxr-xr-x  5 root root       4096 Oct 21 12:49 kernel
+-rw-r--r--  1 root root        110 Oct 21 12:49 kernel-img.conf
+drwxrwxr-x  2 root landscape  4096 May  9  2025 landscape
+-rw-r--r--  1 root root      19980 Nov 13 04:33 ld.so.cache
+-rw-r--r--  1 root root         34 Dec 16  2020 ld.so.conf
+drwxr-xr-x  2 root root       4096 Oct 21 12:49 ld.so.conf.d
+drwxr-xr-x  2 root root       4096 Oct 21 12:49 ldap
+-rw-r--r--  1 root root        267 Oct 15  2021 legal
+-rw-r--r--  1 root root        191 Mar 17  2022 libaudit.conf
+drwxr-xr-x  3 root root       4096 Oct 21 12:49 libblockdev
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 libnl-3
+-rw-r--r--  1 root root       2996 Mar  4  2022 locale.alias
+-rw-r--r--  1 root root       9456 Oct 21 12:50 locale.gen
+lrwxrwxrwx  1 root root         33 Nov 13 04:31 localtime -> /usr/share/zoneinfo/Europe/Berlin
+drwxr-xr-x  4 root root       4096 Oct 21 12:49 logcheck
+-rw-r--r--  1 root root      10734 Nov 11  2021 login.defs
+-rw-r--r--  1 root root        592 Jan 24  2022 logrotate.conf
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 logrotate.d
+-rw-r--r--  1 root root        104 Sep 10  2024 lsb-release
+drwxr-xr-x  3 root root       4096 Oct 21 12:50 lvm
+-r--r--r--  1 root root         33 Nov 13 04:31 machine-id
+-rw-r--r--  1 root root        111 Sep 11  2023 magic
+-rw-r--r--  1 root root        111 Sep 11  2023 magic.mime
+-rw-r--r--  1 root root       5217 Mar 17  2022 manpath.config
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 mdadm
+-rw-r--r--  1 root root      72029 Mar 21  2022 mime.types
+-rw-r--r--  1 root root        744 Jan  8  2022 mke2fs.conf
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 modprobe.d
+-rw-r--r--  1 root root        195 Oct 21 12:48 modules
+drwxr-xr-x  2 root root       4096 Oct 21 12:49 modules-load.d
+-rw-r--r--  1 root root        302 Nov 13 04:31 motd
+lrwxrwxrwx  1 root root         19 Oct 21 12:48 mtab -> ../proc/self/mounts
+drwx------  2 root root       4096 Nov 13 04:31 multipath
+-rw-r--r--  1 root root         41 Oct 31  2023 multipath.conf
+-rw-r--r--  1 root root      11204 Feb  9  2022 nanorc
+drwxr-xr-x  6 root root       4096 Oct 21 12:50 needrestart
+-rw-r--r--  1 root root        767 Mar 24  2022 netconfig
+drwxr-xr-x  2 root root       4096 Nov 13 04:31 netplan
+drwxr-xr-x  4 root root       4096 Oct 21 12:49 network
+drwxr-xr-x  8 root root       4096 Oct 21 12:48 networkd-dispatcher
+-rw-r--r--  1 root root         91 Oct 15  2021 networks
+drwxr-xr-x  2 root root       4096 Oct 21 12:48 newt
+-rwxr-xr-x  1 root root        228 Mar 23  2022 nftables.conf
+-rw-r--r--  1 root root        510 Oct 21 12:48 nsswitch.conf
+drwxr-xr-x  2 root root       4096 Oct 21 12:48 opt
+lrwxrwxrwx  1 root root         21 Sep 10  2024 os-release -> ../usr/lib/os-release
+-rw-r--r--  1 root root       6920 Aug 17  2020 overlayroot.conf
+-rw-r--r--  1 root root        112 Oct 21 12:50 overlayroot.local.conf
+-rw-r--r--  1 root root        552 Aug 12  2020 pam.conf
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 pam.d
+-rw-r--r--  1 root root       1717 Nov 13 04:31 passwd
+-rw-r--r--  1 root root       1666 Oct 21 12:50 passwd-
+drwxr-xr-x  3 root root       4096 Oct 21 12:49 perl
+drwxr-xr-x  3 root root       4096 Oct 21 12:49 pm
+drwxr-xr-x  4 root root       4096 Oct 21 12:49 polkit-1
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 pollinate
+-rw-r--r--  1 root root        582 Oct 15  2021 profile
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 profile.d
+-rw-r--r--  1 root root       2932 Apr  1  2013 protocols
+drwxr-xr-x  2 root root       4096 Oct 21 12:48 python3
+drwxr-xr-x  2 root root       4096 Oct 21 12:49 python3.10
+drwxr-xr-x  2 root root       4096 Nov 13 04:33 rc0.d
+drwxr-xr-x  2 root root       4096 Nov 13 04:33 rc1.d
+drwxr-xr-x  2 root root       4096 Nov 13 04:33 rc2.d
+drwxr-xr-x  2 root root       4096 Nov 13 04:33 rc3.d
+drwxr-xr-x  2 root root       4096 Nov 13 04:33 rc4.d
+drwxr-xr-x  2 root root       4096 Nov 13 04:33 rc5.d
+drwxr-xr-x  2 root root       4096 Nov 13 04:33 rc6.d
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 rcS.d
+lrwxrwxrwx  1 root root         39 Oct 21 12:48 resolv.conf -> ../run/systemd/resolve/stub-resolv.conf
+lrwxrwxrwx  1 root root         13 Dec  5  2023 rmt -> /usr/sbin/rmt
+-rw-r--r--  1 root root        887 Apr  1  2013 rpc
+-rw-r--r--  1 root root       1382 Dec 24  2021 rsyslog.conf
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 rsyslog.d
+-rw-r--r--  1 root root       3663 Jun 20  2016 screenrc
+drwxr-xr-x  4 root root       4096 Oct 21 12:49 security
+drwxr-xr-x  2 root root       4096 Oct 21 12:48 selinux
+-rw-r--r--  1 root root      12813 Mar 27  2021 services
+-rw-r-----  1 root shadow      967 Nov 13 04:31 shadow
+-rw-r-----  1 root shadow      949 Nov 13 04:31 shadow-
+-rw-r--r--  1 root root        158 Oct 21 12:50 shells
+drwxr-xr-x  2 root root       4096 Oct 21 12:49 skel
+drwxr-xr-x  6 root root       4096 Oct 21 12:50 sos
+drwxr-xr-x  4 root root       4096 Nov 13 04:31 ssh
+drwxr-xr-x  4 root root       4096 Oct 21 12:49 ssl
+-rw-r--r--  1 root root          0 Oct 21 12:48 subgid
+-rw-r--r--  1 root root          0 Oct 21 12:48 subuid
+-rw-r--r--  1 root root       4573 Feb 14  2022 sudo.conf
+-rw-r--r--  1 root root       9390 Feb 14  2022 sudo_logsrvd.conf
+-r--r-----  1 root root       1671 Feb  8  2022 sudoers
+drwxr-x---  2 root root       4096 Nov 13 04:31 sudoers.d
+-rw-r--r--  1 root root       2355 Feb 25  2022 sysctl.conf
+drwxr-xr-x  2 root root       4096 Nov 13 04:31 sysctl.d
+drwxr-xr-x  5 root root       4096 Oct 21 12:47 systemd
+drwxr-xr-x  2 root root       4096 Oct 21 12:49 terminfo
+-rw-r--r--  1 root root         14 Nov 13 04:31 timezone
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 tmpfiles.d
+drwxr-xr-x  2 root root       4096 Oct 21 12:49 ubuntu-advantage
+-rw-r--r--  1 root root       1260 Jun 16  2020 ucf.conf
+drwxr-xr-x  4 root root       4096 Oct 21 12:49 udev
+drwxr-xr-x  3 root root       4096 Oct 21 12:50 ufw
+drwxr-xr-x  3 root root       4096 Oct 21 12:50 update-manager
+drwxr-xr-x  2 root root       4096 Oct 21 12:50 update-motd.d
+drwxr-xr-x  2 root root       4096 Mar  4  2024 update-notifier
+-rw-r--r--  1 root root       1523 Mar 25  2022 usb_modeswitch.conf
+drwxr-xr-x  2 root root       4096 Sep  6  2021 usb_modeswitch.d
+drwxr-xr-x  2 root root       4096 Oct 21 12:49 vim
+drwxr-xr-x  4 root root       4096 Oct 21 12:50 vmware-tools
+lrwxrwxrwx  1 root root         23 Oct 21 12:48 vtrgb -> /etc/alternatives/vtrgb
+-rw-r--r--  1 root root       4942 Jun 19  2024 wgetrc
+-rw-r--r--  1 root root        681 Mar 23  2022 xattr.conf
+drwxr-xr-x  4 root root       4096 Oct 21 12:48 xdg
+-rw-r--r--  1 root root        460 Dec  8  2021 zsh_command_not_found
+root@vmi2709525:/etc# cat os-release 
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+hello hi how are you
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+root@vmi2709525:/etc# cd /root/
+root@vmi2709525:~# pwd
+/root
+root@vmi2709525:~# ls -al
+total 32
+drwx------  5 root root 4096 Nov 13 04:33 .
+drwxr-xr-x 19 root root 4096 Nov 13 04:31 ..
+-rw-------  1 root root    7 Nov 13 04:33 .bash_history
+-rw-r--r--  1 root root 3106 Oct 15  2021 .bashrc
+drwx------  2 root root 4096 Nov 13 04:31 .cache
+-rw-r--r--  1 root root  161 Jul  9  2019 .profile
+drwx------  2 root root 4096 Nov 13 04:31 .ssh
+drwx------  3 root root 4096 Nov 13 04:31 snap
+root@vmi2709525:~# cat vijay.txt
+hello hi how are you
+root@vmi2709525:~# cat /etc/os-release
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+root@vmi2709525:~# hostname -I
+185.217.126.127 172.17.0.1 2a02:c207:2270:9525::1
+root@vmi2709525:~# hostname vijay
+root@vmi2709525:~# exit
+logout
+Connection to 185.217.126.127 closed.
+PS D:\DevOps\13nov25> ssh root@185.217.126.127
+root@185.217.126.127's password: 
+Welcome to Ubuntu 22.04.5 LTS (GNU/Linux 5.15.0-160-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Thu Nov 13 04:52:20 CET 2025
+
+  System load:           0.0
+  Usage of /:            1.9% of 145.19GB
+  Memory usage:          4%
+  Swap usage:            0%
+  Processes:             122
+  Users logged in:       0
+  IPv4 address for eth0: 185.217.126.127
+  IPv6 address for eth0: 2a02:c207:2270:9525::1
+
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+fdfjsklfjlsdad;fjsdkldslfkdjflsdjflsfkjfl;sdfsdlkfjsdljfsdlfsdjas;sdjlsdfjsdlfjsdlfjsll;
+
+Enable ESM Apps to receive additional future security updates.
+
+
+See https://ubuntu.com/esm or run: sudo pro status
+
+New release '24.04.3 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+
+*** System restart required ***
+  _____
+ / ___/___  _  _ _____ _   ___  ___
+| |   / _ \| \| |_   _/ \ | _ )/ _ \
+| |__| (_) | .` | | |/ _ \| _ \ (_) |
+ \____\___/|_|\_| |_/_/ \_|___/\___/
+
+Welcome!
+
+This server is hosted by Contabo. If you have any questions or need help,
+please don't hesitate to contact us at support@contabo.com.
+
+Last login: Thu Nov 13 04:33:08 2025 from 49.35.195.186
+root@vijay:~# vim anil.txt
+root@vijay:~# cat anil.txt
+fdfjsklfjlsdad;fjsdkldslfkdjflsdjflsfkjfl;sdfsdlkfjsdljfsdlfsdjas;sdjlsdfjsdlfjsdlfjsll;
+root@vijay:~# vim vijay.txt
+root@vijay:~# vim vijay.txt 
+root@vijay:~# client_loop: send disconnect: Connection reset by peer
+PS D:\DevOps\13nov25> ssh root@185.217.126.127
+root@185.217.126.127's password: 
+Welcome to Ubuntu 22.04.5 LTS (GNU/Linux 5.15.0-160-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Thu Nov 13 05:12:15 CET 2025
+
+  System load:           0.0
+  Usage of /:            1.9% of 145.19GB
+  Memory usage:          4%
+  Swap usage:            0%
+  Processes:             122
+  Users logged in:       1
+  IPv4 address for eth0: 185.217.126.127
+  IPv6 address for eth0: 2a02:c207:2270:9525::1
+
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+New release '24.04.3 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+
+*** System restart required ***
+  _____
+ / ___/___  _  _ _____ _   ___  ___
+| |   / _ \| \| |_   _/ \ | _ )/ _ \
+| |__| (_) | .` | | |/ _ \| _ \ (_) |
+ \____\___/|_|\_| |_/_/ \_|___/\___/
+
+Welcome!
+
+This server is hosted by Contabo. If you have any questions or need help,
+please don't hesitate to contact us at support@contabo.com.
+
+Last login: Thu Nov 13 04:52:22 2025 from 49.35.195.186
+root@vijay:~# pwd
+/root
+root@vijay:~# apt install apache2
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following additional packages will be installed:
+  apache2-bin apache2-data apache2-utils bzip2 libapr1 libaprutil1 libaprutil1-dbd-sqlite3 libaprutil1-ldap     
+  liblua5.3-0 mailcap mime-support ssl-cert
+Suggested packages:
+  apache2-doc apache2-suexec-pristine | apache2-suexec-custom www-browser bzip2-doc
+Enabling module alias.
+Enabling module dir.
+Enabling module autoindex.
+Enabling module env.
+Enabling module mime.
+Enabling module negotiation.
+Enabling module setenvif.
+Enabling module filter.
+Enabling module deflate.
+Enabling module status.
+Enabling module reqtimeout.
+Enabling conf charset.
+Enabling conf localized-error-pages.
+Enabling conf other-vhosts-access-log.
+Enabling conf security.
+Enabling conf serve-cgi-bin.
+Enabling site 000-default.
+Created symlink /etc/systemd/system/multi-user.target.wants/apache2.service → /lib/systemd/system/apache2.service.
+Created symlink /etc/systemd/system/multi-user.target.wants/apache-htcacheclean.service → /lib/systemd/system/apache-htcacheclean.service.
+Processing triggers for ufw (0.36.1-4ubuntu0.1) ...
+Processing triggers for man-db (2.10.2-1) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.11) ...
+ systemctl restart packagekit.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+root@vijay:~# apt remove apache2
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following packages were automatically installed and are no longer required:
+Removing apache2 (2.4.52-1ubuntu4.16) ...
+Processing triggers for man-db (2.10.2-1) ...
+Processing triggers for ufw (0.36.1-4ubuntu0.1) ...
+root@vijay:~# apt install apache2
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+Suggested packages:
+  apache2-doc apache2-suexec-pristine | apache2-suexec-custom www-browser
+The following NEW packages will be installed:
+  apache2
+0 upgraded, 1 newly installed, 0 to remove and 1 not upgraded.
+Need to get 97.9 kB of archives.
+After this operation, 548 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 apache2 amd64 2.4.52-1ubuntu4.16 [97.9 kB]      
+Fetched 97.9 kB in 1s (132 kB/s)
+Selecting previously unselected package apache2.
+(Reading database ... 95159 files and directories currently installed.)
+Preparing to unpack .../apache2_2.4.52-1ubuntu4.16_amd64.deb ...
+Unpacking apache2 (2.4.52-1ubuntu4.16) ...
+Setting up apache2 (2.4.52-1ubuntu4.16) ...
+apache-htcacheclean.service is a disabled or a static unit not running, not starting it.
+Processing triggers for man-db (2.10.2-1) ...
+Processing triggers for ufw (0.36.1-4ubuntu0.1) ...
+Scanning processes...
+Scanning linux images...
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+root@vijay:~# systemctl status apache2
+● apache2.service - The Apache HTTP Server
+     Loaded: loaded (/lib/systemd/system/apache2.service; enabled; vendor preset: enabled)
+     Active: active (running) since Thu 2025-11-13 05:14:31 CET; 37s ago
+       Docs: https://httpd.apache.org/docs/2.4/
+   Main PID: 11343 (apache2)
+      Tasks: 55 (limit: 9475)
+     Memory: 5.0M
+        CPU: 71ms
+     CGroup: /system.slice/apache2.service
+             ├─11343 /usr/sbin/apache2 -k start
+             ├─11345 /usr/sbin/apache2 -k start
+             └─11346 /usr/sbin/apache2 -k start
+
+Nov 13 05:14:31 vijay systemd[1]: Starting The Apache HTTP Server...
+Nov 13 05:14:31 vijay systemd[1]: Started The Apache HTTP Server.
+root@vijay:~#
